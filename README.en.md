@@ -5,7 +5,7 @@
 - **Status**: Open — topic and literature review, NOT an original literary claim (NOT proved)
 - **Repository type**: Nobel-track candidate topic · bilingual ZH/EN review
 
-> This repository is part of the "Nobel frontier candidate topics" series. The selection is based on public visibility, literary-h standing and existing recognition; it **does not constitute a prediction of any prize outcome**, nor an original scholarly verdict on the author's work.
+> This repository is part of the "Nobel frontier candidate topics" series. The selection is based on public visibility, literary standing and existing recognition; it **does not constitute a prediction of any prize outcome**, nor an original scholarly verdict on the author's work.
 
 ## 1. Background
 
@@ -46,7 +46,8 @@ Don DeLillo was born on 20 November 1936 in the Bronx, New York City, to an Ital
 
 ## 4. Limitations and risks
 
-- "Prize-track" is a selection judgement based on public visibility, literary standing and existing awards; it **does not predict the future Nobel Literature prize**.\n- This repository does not represent original research, a definitive literary verdict, or a value judgement; readings of the works remain subject to multiple scholarly positions.
+- "Prize-track" is a selection judgement based on public visibility, literary standing and existing awards; it **does not predict the future Nobel Literature prize**.
+- This repository does not represent original research, a definitive literary verdict, or a value judgement; readings of the works remain subject to multiple scholarly positions.
 - Some first-publication years, award editions and translation details were not checked one by one this round; return to the original publications and official award records when citing.
 - The cloud environment has no Lean toolchain or Mathlib cache; this is a literature topic with no corresponding formal proof target.
 
